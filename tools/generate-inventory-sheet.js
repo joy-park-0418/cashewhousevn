@@ -17,7 +17,10 @@ function escapeCsv(value) {
 
 async function fetchStockMap() {
   try {
-    const response = await fetch(apiUrl, { cache: "no-store" });
+    const response = await fetch(apiUrl, {
+      cache: "no-store",
+      signal: AbortSignal.timeout(12000),
+    });
     if (!response.ok) return new Map();
     const payload = await response.json();
     const rows = Array.isArray(payload?.rows) ? payload.rows : [];
