@@ -1,20 +1,20 @@
 menu_key,menu_name_en,stock_status
 ,--- Loaf Bread ---,
-milk-bread,Milk Bread,in_stock
-sugar-toast,Sugar Toast,in_stock
+milk-bread,Milk Bread,sold_out
+sugar-toast,Sugar Toast,sold_out
 whole-wheat-bread,Whole Wheat Bread,in_stock
-cashew-strawberry-jam-toast,Cashew Strawberry Jam Toast,in_stock
+cashew-strawberry-jam-toast,Cashew Strawberry Jam Toast,sold_out
 cashew-chestnut-bread,Cashew Chestnut Bread,in_stock
-egg-mayo-sandwich,Egg Mayo Sandwich,in_stock
+egg-mayo-sandwich,Egg Mayo Sandwich,sold_out
 ,--- Artisan Bread ---,
-wine-fig-cream-cheese-sourdough,Wine Fig Cream Cheese Sourdough,in_stock
-honey-sweet-potato-sourdough,Honey Sweet Potato Sourdough,in_stock
-chestnut-sourdough,Chestnut Sourdough,in_stock
+wine-fig-cream-cheese-sourdough,Wine Fig Cream Cheese Sourdough,sold_out
+honey-sweet-potato-sourdough,Honey Sweet Potato Sourdough,sold_out
+chestnut-sourdough,Chestnut Sourdough,sold_out
 chocolate-baguette,Chocolate Baguette,in_stock
 fig-cream-cheese-baguette,Fig Cream Cheese Baguette,in_stock
-red-bean-butter-baguette,Red Bean Butter Baguette,in_stock
-kaya-jam-butter-baguette,Kaya Jam Butter Baguette,in_stock
-peach-cream-cheese-ciabatta,Peach Cream Cheese Ciabatta,in_stock
+red-bean-butter-baguette,Red Bean Butter Baguette,sold_out
+kaya-jam-butter-baguette,Kaya Jam Butter Baguette,sold_out
+peach-cream-cheese-ciabatta,Peach Cream Cheese Ciabatta,sold_out
 basil-tomato-olive-cheese-ciabatta,Basil Tomato Olive Cheese Ciabatta,in_stock
 plain-ciabatta,Plain Ciabatta,in_stock
 ,--- Salt Bread & Bagel ---,
@@ -24,29 +24,29 @@ red-bean-butter-salt-bread,Red Bean Butter Salt Bread,in_stock
 green-onion-cream-cheese-salt-bread,Green Onion Cream Cheese Salt Bread,in_stock
 corn-cheese-salt-bread,Corn Cheese Salt Bread,sold_out
 sriracha-mayo-sausage-salt-bread,Sriracha Mayo Sausage Salt Bread,sold_out
-choco-salt-bread,Choco Salt Bread,in_stock
+choco-salt-bread,Choco Salt Bread,sold_out
 mocha-salt-bread,Mocha Salt Bread,in_stock
 plain-bagel,Plain Bagel,in_stock
 salt-bagel,Salt Bagel,in_stock
 olive-cheese-bagel,Olive Cheese Bagel,in_stock
 potato-cheese-bagel,Potato Cheese Bagel,in_stock
 ,--- Sweet Bread ---,
-cashew-cinnamon-roll,Cashew Cinnamon Roll,in_stock
+cashew-cinnamon-roll,Cashew Cinnamon Roll,sold_out
 condensed-milk-bread,Condensed Milk Bread,in_stock
 cashew-bun,Cashew Bun,in_stock
 cream-cashew-bun,Cream Cashew Bun,in_stock
 cashew-butter-cream-sand,Cashew Butter Cream Sand,in_stock
-cream-cheese-roll-bread,Cream Cheese Roll Bread,in_stock
+cream-cheese-roll-bread,Cream Cheese Roll Bread,sold_out
 condensed-coffee-bread,Condensed Coffee Bread,in_stock
 blueberry-bread,Blueberry Bread,in_stock
-sweet-potato-bread,Sweet Potato Bread,in_stock
+sweet-potato-bread,Sweet Potato Bread,sold_out
 cream-cheese-cashew-bread,Cream Cheese Cashew Bread,in_stock
 cranberry-cream-cheese-bread,Cranberry Cream Cheese Bread,in_stock
 sausage-bread,Sausage Bread,in_stock
 sweet-red-bean-bread,Sweet Red Bean Bread,in_stock
 butter-mochi,Butter Mochi,in_stock
-garlic-cream-cheese-baguette,Garlic Cream Cheese Baguette,in_stock
-shrimp-baguette,Shrimp Baguette,in_stock
+garlic-cream-cheese-baguette,Garlic Cream Cheese Baguette,sold_out
+shrimp-baguette,Shrimp Baguette,sold_out
 ,--- Cookie & Small Sweets ---,
 cashew-ball-cookie-large,Cashew Ball Cookie (Large),in_stock
 cashew-ball-cookie-small,Cashew Ball Cookie (Small),in_stock
@@ -69,9 +69,11 @@ chocolate-madeleine,Chocolate Madeleine,in_stock
 espresso-madeleine,Espresso Madeleine,in_stock
 cashew-gianduja-madeleine,Cashew Gianduja Madeleine,in_stock
 matcha-white-chocolate-madeleine,Matcha White Chocolate Madeleine,in_stock
+stollen-madeleine,Stollen Madeleine,in_stock
 cashew-carrot-cake,Cashew Carrot Cake,in_stock
 double-chocolate-muffin,Double Chocolate Muffin,in_stock
 ,--- Gift Set ---,
+stollen,Stollen,in_stock
 cashew-house-gift-set-25,Cashew House Gift Set 25,in_stock
 cashew-house-gift-set-30,Cashew House Gift Set 30,in_stock
 cashew-house-gift-set-66,Cashew House Gift Set 66,in_stock
@@ -80,7 +82,7 @@ cashew-basil-pesto,Cashew Basil Pesto,in_stock
 homemade-raspberry-jam,Homemade Raspberry Jam,sold_out
 homemade-blueberry-jam,Homemade Blueberry Jam,sold_out
 ,--- Cashew Product ---,
-dream-cashew-nut-210g,Dream Cashew Nut 210g,in_stock
+dream-cashew-nut-210g,Dream Cashew Nut 210g,sold_out
 nuridal-cashew-nut-70g,NURIDAL Cashew Nut 70g,in_stock
 nuridal-cashew-nut-250g,NURIDAL Cashew Nut 250g,in_stock
-nuridal-cashew-nut-500g,NURIDAL Cashew Nut 500g,sold_out
+nuridal-cashew-nut-500g,NURIDAL Cashew Nut 500g,in_stock

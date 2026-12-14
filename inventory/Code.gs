@@ -111,8 +111,10 @@ const MENU_CATALOG = [
   ["cakeMadeleine", "espresso-madeleine", "Espresso Madeleine"],
   ["cakeMadeleine", "cashew-gianduja-madeleine", "Cashew Gianduja Madeleine"],
   ["cakeMadeleine", "matcha-white-chocolate-madeleine", "Matcha White Chocolate Madeleine"],
+  ["cakeMadeleine", "stollen-madeleine", "Stollen Madeleine"],
   ["cakeMadeleine", "cashew-carrot-cake", "Cashew Carrot Cake"],
   ["cakeMadeleine", "double-chocolate-muffin", "Double Chocolate Muffin"],
+  ["giftSet", "stollen", "Stollen"],
   ["giftSet", "cashew-house-gift-set-25", "Cashew House Gift Set 25"],
   ["giftSet", "cashew-house-gift-set-30", "Cashew House Gift Set 30"],
   ["giftSet", "cashew-house-gift-set-66", "Cashew House Gift Set 66"],
@@ -477,7 +479,7 @@ function doGet(e) {
   if (request.action === "version") {
     return jsonResponse_({
       ok: true,
-      version: "2026-07-26-menu69",
+      version: "2026-12-14-menu77",
       menuCatalogCount: MENU_CATALOG.length,
       hasApply: true,
     });

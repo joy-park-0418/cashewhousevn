@@ -337,6 +337,7 @@ const menuData = [
   { name: { en: "Espresso Madeleine", ko: "에스프레소마들렌" }, category: "cakeMadeleine", description: { en: "Espresso madeleine topped with savory chopped cashews.", ko: "진한 에스프레소 풍미의 마들렌에 고소한 캐슈넛을 올린 마들렌입니다.", vi: "Madeleine huong espresso dam, phu hat dieu bam thom beo.", ja: "濃いエスプレッソ風味のマドレーヌに香ばしいカシューナッツをのせたマドレーヌです。", zh: "浓郁意式浓缩风味玛德莲，铺上香脆腰果碎。" }, priceVnd: 28000, nutsIncluded: true, eggIncluded: true, eggWashIncluded: false, image: "images/에스프레소마들렌.png" },
   { name: { en: "Cashew Gianduja Madeleine", ko: "캐슈잔두야마들렌" }, category: "cakeMadeleine", description: { en: "Gianduja-style madeleine with cashew topping.", ko: "넛츠와 초콜릿 풍미가 어우러진 마들렌", vi: "Madeleine phong cach gianduja voi huong hat va socola hoa quyen.", ja: "ナッツとチョコレートの風味が調和したマドレーヌです。", zh: "坚果与巧克力风味融合的玛德莲。" }, priceVnd: 32000, nutsIncluded: true, eggIncluded: true, eggWashIncluded: false, image: "images/캐슈잔두야마들렌.png" },
   { name: { en: "Matcha White Chocolate Madeleine", ko: "말차 화이트초콜릿 마들렌" }, category: "cakeMadeleine", description: { en: "Matcha madeleine finished with white chocolate.", ko: "고급 말차와 화이트초콜릿이 어우러진 마들렌", vi: "Madeleine ket hop matcha cao cap va socola trang.", ja: "上質な抹茶とホワイトチョコレートが調和したマドレーヌです。", zh: "高品质抹茶与白巧克力融合的玛德莲。" }, priceVnd: 35000, nutsIncluded: true, eggIncluded: true, eggWashIncluded: false, image: "images/말차화이트초코마들렌.png" },
+  { name: { en: "Stollen Madeleine", ko: "슈톨렌 마들렌", vi: "Madeleine Stollen", ja: "シュトーレンマドレーヌ", zh: "史多伦玛德莲" }, category: "cakeMadeleine", description: { en: "Madeleine with dried fruit, nuts, marzipan, and powdered sugar.", ko: "건과일·견과·마지팬과 슈가파우더가 어우러진 슈톨렌 마들렌", vi: "Madeleine Stollen voi trai cay kho, hat, marzipan va duong bot.", ja: "ドライフルーツとナッツ、マジパン、粉砂糖が調和したシュトーレンマドレーヌです。", zh: "干果、坚果、杏仁糖与糖粉交织的史多伦玛德莲。" }, priceVnd: 45000, nutsIncluded: true, eggIncluded: true, eggWashIncluded: false, image: "images/stollen-madeleine.jpg" },
   { name: { en: "Cashew Carrot Cake", ko: "캐슈당근케이크" }, category: "cakeMadeleine", description: { en: "Carrot cake with cashew and cream cheese frosting.", ko: "촉촉한 당근케이크 위에 크림치즈 프로스팅", vi: "Banh carrot mem am phu lop frosting kem pho mai.", ja: "しっとりしたキャロットケーキの上にクリームチーズフロスティングをのせました。", zh: "在湿润胡萝卜蛋糕上覆盖奶油芝士霜。" }, priceVnd: 90000, nutsIncluded: true, eggIncluded: true, image: "images/cake_muffin_match_2.png", imageScale: 1.1 },
   { name: { en: "Double Chocolate Muffin", ko: "더블초코머핀" }, category: "cakeMadeleine", description: { en: "Moist muffin with rich double chocolate taste.", ko: "진한 초콜릿 풍미의 촉촉한 머핀", vi: "Muffin mem am voi huong vi double socola dam da.", ja: "濃厚なチョコレート風味のしっとりマフィンです。", zh: "浓郁双重巧克力风味的湿润玛芬。" }, priceVnd: 65000, nutsIncluded: false, eggIncluded: true, image: "images/cake_muffin_match_1.png", imageScale: 0.85 },
 
@@ -419,6 +420,7 @@ const FIXED_MENU_KEYS = [
   "espresso-madeleine",
   "cashew-gianduja-madeleine",
   "matcha-white-chocolate-madeleine",
+  "stollen-madeleine",
   "cashew-carrot-cake",
   "double-chocolate-muffin",
   "cashew-basil-pesto",
