@@ -50,6 +50,8 @@
     cartSoldOutHint: "Sold out",
     cartDecrease: "Decrease quantity",
     cartIncrease: "Increase quantity",
+    promoStollenDesc: "Traditional Christmas stollen with dried fruit, nuts, and powdered sugar.",
+    promoClose: "Close",
   },
   ko: {
     languageLabel: "언어",
@@ -102,6 +104,8 @@
     cartSoldOutHint: "품절",
     cartDecrease: "수량 줄이기",
     cartIncrease: "수량 늘리기",
+    promoStollenDesc: "건과일·견과·슈가파우더가 어우러진 크리스마스 슈톨렌입니다.",
+    promoClose: "닫기",
   },
   vi: {
     languageLabel: "Ngôn ngữ",
@@ -154,6 +158,8 @@
     cartSoldOutHint: "Hết hàng",
     cartDecrease: "Giảm số lượng",
     cartIncrease: "Tăng số lượng",
+    promoStollenDesc: "Stollen Giáng Sinh truyền thống với trái cây khô, hạt và đường bột.",
+    promoClose: "Đóng",
   },
   ja: {
     languageLabel: "言語",
@@ -206,6 +212,8 @@
     cartSoldOutHint: "売り切れ",
     cartDecrease: "数量を減らす",
     cartIncrease: "数量を増やす",
+    promoStollenDesc: "ドライフルーツとナッツ、粉砂糖がやさしく香るクリスマスのシュトーレンです。",
+    promoClose: "閉じる",
   },
   zh: {
     languageLabel: "语言",
@@ -258,6 +266,8 @@
     cartSoldOutHint: "已售罄",
     cartDecrease: "减少数量",
     cartIncrease: "增加数量",
+    promoStollenDesc: "干果、坚果与糖粉交织的传统圣诞史多伦。",
+    promoClose: "关闭",
   },
 };
 
@@ -339,6 +349,7 @@ const menuData = [
   { name: { en: "NURIDAL Cashew Nut 250g", ko: "NURIDAL 캐슈넛 250g" }, category: "cashewProduct", description: { en: "NURIDAL roasted and salted cashew nuts.", ko: "누리달 로스티드 솔티드 캐슈넛", vi: "Hat dieu rang muoi NURIDAL.", ja: "NURIDAL ロースト＆ソルト カシューナッツ。", zh: "NURIDAL 烘烤加盐腰果。" }, priceVnd: 239000, nutsIncluded: true, eggIncluded: false, eggWashIncluded: false, image: "images/250g.png?v=20260623-2" },
   { name: { en: "NURIDAL Cashew Nut 500g", ko: "NURIDAL 캐슈넛 500g" }, category: "cashewProduct", description: { en: "NURIDAL roasted and salted cashew nuts.", ko: "누리달 로스티드 솔티드 캐슈넛", vi: "Hat dieu rang muoi NURIDAL.", ja: "NURIDAL ロースト＆ソルト カシューナッツ。", zh: "NURIDAL 烘烤加盐腰果。" }, priceVnd: 389000, nutsIncluded: true, eggIncluded: false, eggWashIncluded: false, image: "images/500g.png?v=20260623-2" },
 
+  { name: { en: "Stollen", ko: "슈톨렌", vi: "Stollen", ja: "シュトーレン", zh: "史多伦" }, category: "giftSet", description: { en: "Traditional Christmas stollen with dried fruit, nuts, and powdered sugar.", ko: "건과일·견과·슈가파우더가 어우러진 크리스마스 슈톨렌입니다.", vi: "Stollen Giáng Sinh truyền thống với trái cây khô, hạt và đường bột.", ja: "ドライフルーツとナッツ、粉砂糖がやさしく香るクリスマスのシュトーレンです。", zh: "干果、坚果与糖粉交织的传统圣诞史多伦。" }, priceVnd: 630000, nutsIncluded: true, eggIncluded: true, eggWashIncluded: false, image: "images/stollen.jpg" },
   { name: { en: "Cashew House Gift Set 25", ko: "캐슈하우스 선물세트25" }, category: "giftSet", description: { en: "Gift set composed of 1 mini cashew scone and 5 madeleines.", ko: "미니캐슈스콘1개와 5개의 마들렌 구성", vi: "Bo qua tang gom 1 mini scone hat dieu va 5 banh madeleine.", ja: "ミニカシュースコーン1個とマドレーヌ5個で構成されたギフトセット。", zh: "由1个迷你腰果司康和5个玛德莲组成的礼盒。" }, priceVnd: 250000, nutsIncluded: true, eggIncluded: true, eggWashIncluded: false, image: "images/선물세트25-1.jpg", images: ["images/선물세트25-1.jpg", "images/선물세트25-2.jpg"], imagePositions: ["100% center", "center"] },
   { name: { en: "Cashew House Gift Set 30", ko: "캐슈하우스 선물세트30" }, category: "giftSet", description: { en: "Gift set composed of 1 crunch toffee, 2 cashew chocolate cookies, and 2 madeleines.", ko: "크런치토피1개과 캐슈초콜릿쿠키2개, 마들렌2개의 구성", vi: "Bo qua tang gom 1 crunch toffee, 2 cookie socola hat dieu va 2 banh madeleine.", ja: "クランチトフィー1個、カシューチョコレートクッキー2個、マドレーヌ2個で構成されたギフトセット。", zh: "由1个脆太妃糖、2个腰果巧克力曲奇和2个玛德莲组成的礼盒。" }, priceVnd: 300000, nutsIncluded: true, eggIncluded: true, eggWashIncluded: false, image: "images/선물세트30-1.jpg", images: ["images/선물세트30-1.jpg", "images/선물세트30-2.jpg"], imagePositions: ["center", "center 60%"] },
   { name: { en: "Cashew House Gift Set 66", ko: "캐슈하우스 선물세트 66" }, category: "giftSet", description: { en: "Gift set composed of Cashew Mini Scones, Cashew Crunch Toffee, 4 Cashew Chocolate Cookies, and 10 Madeleines.", ko: "캐슈미니스콘, 캐슈크런치토피, 캐슈초콜릿쿠키 4개, 마들렌 10개로 구성된 선물세트", vi: "Bo qua tang gom mini scone hat dieu, cashew crunch toffee, 4 cookie socola hat dieu va 10 banh madeleine.", ja: "カシューミニスコーン、カシュークランチトフィー、カシューチョコレートクッキー4個、マドレーヌ10個で構成されたギフトセット。", zh: "由腰果迷你司康、腰果脆太妃糖、4个腰果巧克力曲奇和10个玛德莲组成的礼盒。" }, priceVnd: 660000, nutsIncluded: true, eggIncluded: true, eggWashIncluded: false, image: "images/선물세트66-1.jpg", images: ["images/선물세트66-1.jpg", "images/선물세트66-2.jpg"], imagePositions: ["center 57%", "center 62%"] },
@@ -417,6 +428,7 @@ const FIXED_MENU_KEYS = [
   "nuridal-cashew-nut-70g",
   "nuridal-cashew-nut-250g",
   "nuridal-cashew-nut-500g",
+  "stollen",
   "cashew-house-gift-set-25",
   "cashew-house-gift-set-30",
   "cashew-house-gift-set-66",
@@ -851,6 +863,7 @@ async function refreshInventoryStatuses() {
       inventoryStatusByKey.set(menuKey, stockStatus);
     });
     renderMenus();
+    updatePromoModalContent();
   } catch (error) {
     console.warn("Inventory API unavailable:", error);
   }
@@ -1048,6 +1061,7 @@ languageSelect.addEventListener("change", (event) => {
   renderTabs();
   renderMenus();
   renderCart();
+  updatePromoModalContent();
 });
 
 cartFab?.addEventListener("click", openCart);
@@ -1056,11 +1070,98 @@ cartOverlay?.addEventListener("click", closeCart);
 cartClearBtn?.addEventListener("click", clearCart);
 cartCopyBtn?.addEventListener("click", copyOrderText);
 
+const PROMO_STOLLEN_KEY = "stollen";
+const PROMO_DISMISS_STORAGE_KEY = "cashew-promo-stollen-dismissed";
+const promoModal = document.querySelector("#promoModal");
+const promoAddBtn = document.querySelector("#promoAddBtn");
+
+function isPromoDismissed() {
+  try {
+    return sessionStorage.getItem(PROMO_DISMISS_STORAGE_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function markPromoDismissed() {
+  try {
+    sessionStorage.setItem(PROMO_DISMISS_STORAGE_KEY, "1");
+  } catch {
+    // Ignore storage failures and still close the modal.
+  }
+}
+
+function updatePromoModalContent() {
+  if (!promoModal) return;
+  const menu = findMenuByKey(PROMO_STOLLEN_KEY);
+  if (!menu) return;
+
+  const title = promoModal.querySelector("#promoModalTitle");
+  const image = promoModal.querySelector(".promo-modal__image");
+  const price = promoModal.querySelector(".promo-modal__price");
+  const allergyItems = promoModal.querySelectorAll(".promo-modal__allergy-item");
+
+  if (title) title.textContent = getMenuDisplayName(menu);
+  if (image) {
+    image.src = menu.image;
+    image.alt = getMenuDisplayName(menu);
+  }
+  if (price) price.textContent = "630.000동";
+  if (allergyItems[0]) {
+    allergyItems[0].innerHTML = `EGG <span class="allergy-status ${menu.eggIncluded ? "is-included" : "is-excluded"}" aria-label="${toIncludedText(menu.eggIncluded)}">${getAllergyEmoji(menu.eggIncluded)}</span>`;
+  }
+  if (allergyItems[1]) {
+    allergyItems[1].innerHTML = `NUTS <span class="allergy-status ${menu.nutsIncluded ? "is-included" : "is-excluded"}" aria-label="${toIncludedText(menu.nutsIncluded)}">${getAllergyEmoji(menu.nutsIncluded)}</span>`;
+  }
+  const closeBtn = promoModal.querySelector(".promo-modal__close");
+  if (closeBtn) closeBtn.setAttribute("aria-label", t("promoClose"));
+
+  if (promoAddBtn) {
+    promoAddBtn.textContent = t("cartAdd");
+    const stockStatus = normalizeStockStatus(inventoryStatusByKey.get(PROMO_STOLLEN_KEY));
+    promoAddBtn.disabled = stockStatus === "sold_out";
+    promoAddBtn.title = stockStatus === "sold_out" ? t("cartSoldOutHint") : "";
+  }
+}
+
+function openPromoModal() {
+  if (!promoModal || isPromoDismissed()) return;
+  updatePromoModalContent();
+  promoModal.hidden = false;
+  document.body.classList.add("promo-open");
+}
+
+function closePromoModal() {
+  if (!promoModal) return;
+  promoModal.hidden = true;
+  document.body.classList.remove("promo-open");
+  markPromoDismissed();
+}
+
+promoModal?.querySelectorAll("[data-promo-close]").forEach((element) => {
+  element.addEventListener("click", closePromoModal);
+});
+
+promoAddBtn?.addEventListener("click", () => {
+  if (promoAddBtn.disabled) return;
+  addToCart(PROMO_STOLLEN_KEY);
+  showCartToast(t("cartAdded"));
+  closePromoModal();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && promoModal && !promoModal.hidden) {
+    closePromoModal();
+  }
+});
+
 loadCart();
 updateStaticTexts();
 renderTabs();
 renderMenus();
 renderCart();
 updateCartFab();
+updatePromoModalContent();
+openPromoModal();
 refreshInventoryStatuses();
 setInterval(refreshInventoryStatuses, INVENTORY_REFRESH_MS);

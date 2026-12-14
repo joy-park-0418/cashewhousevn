@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CASHEW HOUSE BAKERY MENU</title>
-    <link rel="stylesheet" href="styles.css?v=20260729-3" />
+    <link rel="stylesheet" href="styles.css?v=20261214-1" />
   </head>
   <body>
     <header class="hero">
@@ -126,6 +126,26 @@
       </article>
     </template>
 
+    <div id="promoModal" class="promo-modal" hidden role="dialog" aria-modal="true" aria-labelledby="promoModalTitle">
+      <div class="promo-modal__backdrop" data-promo-close></div>
+      <div class="promo-modal__dialog">
+        <button type="button" class="promo-modal__close" data-promo-close aria-label="Close">×</button>
+        <div class="promo-modal__image-wrap">
+          <img class="promo-modal__image" src="images/stollen.jpg" alt="Stollen" />
+        </div>
+        <div class="promo-modal__body">
+          <h2 id="promoModalTitle" class="promo-modal__title">슈톨렌</h2>
+          <p class="promo-modal__desc" data-i18n="promoStollenDesc">건과일·견과·슈가파우더가 어우러진 크리스마스 슈톨렌입니다.</p>
+          <p class="promo-modal__price">630.000동</p>
+          <p class="promo-modal__allergy">
+            <span class="promo-modal__allergy-item">EGG <span class="allergy-status is-included" aria-label="Included">⭕</span></span>
+            <span class="promo-modal__allergy-item">NUTS <span class="allergy-status is-included" aria-label="Included">⭕</span></span>
+          </p>
+          <button type="button" id="promoAddBtn" class="promo-modal__add-btn" data-i18n="cartAdd">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
     <div id="cartOverlay" class="cart-overlay" hidden></div>
     <aside id="cartPanel" class="cart-panel" aria-hidden="true" aria-labelledby="cartPanelTitle">
       <div class="cart-panel__header">
@@ -149,6 +169,6 @@
     </button>
     <p id="cartToast" class="cart-toast" role="status" aria-live="polite" hidden></p>
 
-    <script src="script.js?v=20261128-1"></script>
+    <script src="script.js?v=20261214-1"></script>
   </body>
 </html>

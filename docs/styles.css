@@ -1018,6 +1018,132 @@ body.cart-open {
   display: none;
 }
 
+.promo-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 160;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.promo-modal[hidden] {
+  display: none;
+}
+
+.promo-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(43, 33, 27, 0.55);
+}
+
+.promo-modal__dialog {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: min(440px, 100%);
+  max-height: min(92vh, 920px);
+  overflow: auto;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 24px 48px rgba(46, 28, 15, 0.22);
+}
+
+.promo-modal__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(255, 253, 251, 0.92);
+  color: var(--text);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.promo-modal__image-wrap {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #f3e9df;
+}
+
+.promo-modal__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.promo-modal__body {
+  display: grid;
+  gap: 10px;
+  padding: 18px 18px 20px;
+}
+
+.promo-modal__title {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.promo-modal__desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.promo-modal__price {
+  margin: 2px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.promo-modal__allergy {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.promo-modal__add-btn {
+  width: 100%;
+  height: 44px;
+  margin-top: 4px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: #fff8f1;
+  color: var(--accent-dark);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.promo-modal__add-btn:hover:not(:disabled) {
+  background: var(--accent);
+  color: #fff;
+}
+
+.promo-modal__add-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+body.promo-open {
+  overflow: hidden;
+}
+
 @media (max-width: 700px) {
   .language-switcher {
     position: static;
