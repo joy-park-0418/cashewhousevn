@@ -14,7 +14,6 @@ chocolate-baguette	Chocolate Baguette	in_stock
 fig-cream-cheese-baguette	Fig Cream Cheese Baguette	in_stock
 red-bean-butter-baguette	Red Bean Butter Baguette	sold_out
 kaya-jam-butter-baguette	Kaya Jam Butter Baguette	sold_out
-peach-cream-cheese-ciabatta	Peach Cream Cheese Ciabatta	sold_out
 basil-tomato-olive-cheese-ciabatta	Basil Tomato Olive Cheese Ciabatta	in_stock
 plain-ciabatta	Plain Ciabatta	in_stock
 	--- Salt Bread & Bagel ---	
@@ -37,7 +36,6 @@ cashew-bun	Cashew Bun	in_stock
 cream-cashew-bun	Cream Cashew Bun	in_stock
 cashew-butter-cream-sand	Cashew Butter Cream Sand	in_stock
 cream-cheese-roll-bread	Cream Cheese Roll Bread	sold_out
-condensed-coffee-bread	Condensed Coffee Bread	in_stock
 blueberry-bread	Blueberry Bread	in_stock
 sweet-potato-bread	Sweet Potato Bread	sold_out
 cream-cheese-cashew-bread	Cream Cheese Cashew Bread	in_stock
@@ -54,7 +52,6 @@ cashew-crunch-toffee	Cashew Crunch Toffee	in_stock
 dark-chocolate-cashew-cookie	Dark Chocolate Cashew Cookie	in_stock
 white-chocolate-cashew-cookie	White Chocolate Cashew Cookie	in_stock
 caramel-cashew-rocher-chocolate	Caramel Cashew Rocher Chocolate	in_stock
-double-berry-jam-cookie	Double Berry Jam Cookie	sold_out
 milk-ganache-cookie	Milk Ganache Cookie	in_stock
 cashew-cocoa-crispy-cookie	Cashew Cocoa Crispy Cookie	in_stock
 	--- Scone ---	
@@ -66,7 +63,6 @@ cashew-nut-scone	Cashew Nut Scone	in_stock
 earl-grey-madeleine	Earl Grey Madeleine	in_stock
 lemon-madeleine	Lemon Madeleine	in_stock
 chocolate-madeleine	Chocolate Madeleine	in_stock
-espresso-madeleine	Espresso Madeleine	in_stock
 cashew-gianduja-madeleine	Cashew Gianduja Madeleine	in_stock
 matcha-white-chocolate-madeleine	Matcha White Chocolate Madeleine	in_stock
 stollen-madeleine	Stollen Madeleine	in_stock
