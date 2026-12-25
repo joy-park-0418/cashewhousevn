@@ -86,6 +86,7 @@ const MENU_CATALOG = [
   ["sweetBread", "cream-cheese-cashew-bread", "Cream Cheese Cashew Bread"],
   ["sweetBread", "cranberry-cream-cheese-bread", "Cranberry Cream Cheese Bread"],
   ["sweetBread", "sausage-bread", "Sausage Bread"],
+  ["sweetBread", "onion-sausage-bread", "Onion Sausage Bread"],
   ["sweetBread", "sweet-red-bean-bread", "Sweet Red Bean Bread"],
   ["sweetBread", "butter-mochi", "Butter Mochi"],
   ["sweetBread", "garlic-cream-cheese-baguette", "Garlic Cream Cheese Baguette"],
